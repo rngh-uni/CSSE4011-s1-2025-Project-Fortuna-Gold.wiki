@@ -6,6 +6,20 @@ This approach enables efficient data collection in diverse and challenging envir
 
 Finally, the Mobile node will have 2 configurable modes of operation: Discrete and Continuous. In the discrete mode, the mobile node will wait to receive a signal from the base node before collecting and transmitting sensor data. In the Continuous mode, the mobile node will continuously collect and transmit the sensor data to the base node.
 
+# Block diagrams
+
+Diagram for whole system:
+![Screenshot 2025-05-16 131950](https://github.com/user-attachments/assets/65c3d073-73db-469c-ad11-56881b7cec11)
+
+Base node:
+![Screenshot 2025-05-16 132124](https://github.com/user-attachments/assets/209eec1f-6553-4882-b563-dd4d74b123ff)
+
+Mobile node:
+![Screenshot 2025-05-16 132231](https://github.com/user-attachments/assets/3013c64d-f968-494b-a8c3-78512b2fdfff)
+
+Viewer node:
+![Screenshot 2025-05-16 132315](https://github.com/user-attachments/assets/fed88d46-aeef-4f57-a12a-c7a4479ab81a)
+
 # DIKW Pyramid
 
 ![dikw_diagram](https://github.com/user-attachments/assets/003d3dcc-44cd-4198-9252-87f5bd45e78a)
