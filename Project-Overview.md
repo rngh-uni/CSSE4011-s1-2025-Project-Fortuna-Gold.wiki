@@ -35,3 +35,20 @@ In addition to the raw sensor measurements, each sensor reading will be allocate
 # Wireless Network Communications
 
 # Deliverables & Key Performance Indicators (KPI)
+1 Communication (base, mobile, viewer):
+The first KPI will be to establish communication between all the nodes and ensure signals and sensor values can be sent and transferred between all of them via bluetooth iBeacon protocols.
+
+2 Sensor Data:
+The next KPI will be to be able to initiate all the sensors already on the device used for the mobile node and then to have the mobile node be able to move around and record sensor data that will then be sent over bluetooth. 
+
+3 Blockchain:
+The next KPI is the usage of blockchain to store information. The way it will work is a signal is sent to the RC car from the PC the mobile node will respond by collecting and sending data back to the PC, the whole interaction will be stored into a block and each transactional block will be chained to the block before it. If all these things can be done successfully this will be a fulfillment of this KPI. 
+
+4 Web Dashboard:
+Another KPI will be use of a web dashboard to display the sensor values transmitted to the PC.
+
+5 Viewer
+This final KPI will be the usage of the screen on the M5 in order to display the data sent to it via bluetooth, this viewer will be used as a simple way of displaying the sensor values received after every transaction made between the mobile and base node. 
+
+Deliverables:
+The goal of this project is to have 3 fully functioning nodes that are capable between the three of them of collecting sensor data from different places in a space being observed and sending them off to a base node which will then store the data using blockchain and send each block to be displayed on both a web dashboard and a viewer node. 
