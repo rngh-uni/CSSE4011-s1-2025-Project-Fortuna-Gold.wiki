@@ -9,7 +9,20 @@ This approach enables efficient data collection in diverse and challenging envir
 ![dikw_diagram](https://github.com/user-attachments/assets/003d3dcc-44cd-4198-9252-87f5bd45e78a)
 
 # Sensor Integration
+This project will utilise two sensors that are both onboard the Thingy52:
+HTS221
+CCS811
+These sensors will collect the following measurements:
+  HTS221
+Temperature (°C)
+Humidity (%)
+  CCS811
+C02 (ppm)
+TVOC (ppb) 
+Both of the sensors can be accessed via the internal I2C bus (I2C_0). The following devices are attached to the bus:
+<img width="121" alt="Screenshot 2025-05-16 122544" src="https://github.com/user-attachments/assets/8478cc98-5d1f-40b2-bd44-3da01ef83f06" />
 
+In addition to the raw sensor measurements, each sensor reading will be allocated an ID and a timestamp by the base node. 
 # Wireless Network Communications
 
 # Deliverables & Key Performance Indicators (KPI)
