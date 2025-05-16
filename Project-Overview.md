@@ -17,14 +17,16 @@ This project will utilise two sensors that are both onboard the Thingy52:
 
 These sensors will collect the following measurements:
 
-  HTS221
+HTS221
+
 * Temperature (°C)
 * Humidity (%)
 
-  CCS811
+CCS811
 
 * C02 (ppm)
 * TVOC (ppb) 
+
 Both of the sensors can be accessed via the internal I2C bus (I2C_0). The following devices are attached to the bus:
 
 <img width="200" alt="Screenshot 2025-05-16 122544" src="https://github.com/user-attachments/assets/8478cc98-5d1f-40b2-bd44-3da01ef83f06" />
