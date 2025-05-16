@@ -8,19 +8,19 @@ Finally, the Mobile node will have 2 configurable modes of operation: Discrete a
 
 # Block diagrams
 
-Diagram for whole system:
+## Overall System:
 
 ![Screenshot 2025-05-16 131950](https://github.com/user-attachments/assets/65c3d073-73db-469c-ad11-56881b7cec11)
 
-Base node:
+## Base node:
 
 ![Screenshot 2025-05-16 132124](https://github.com/user-attachments/assets/209eec1f-6553-4882-b563-dd4d74b123ff)
 
-Mobile node:
+## Mobile node:
 
 ![Screenshot 2025-05-16 132231](https://github.com/user-attachments/assets/3013c64d-f968-494b-a8c3-78512b2fdfff)
 
-Viewer node:
+## Viewer node:
 
 ![Screenshot 2025-05-16 132315](https://github.com/user-attachments/assets/fed88d46-aeef-4f57-a12a-c7a4479ab81a)
 
