@@ -55,6 +55,8 @@ The base node will send a request for data collection, which the mobile node wil
 
 The base node’s commands to the mobile node will store its instructions in the major and minor bytes of the advertisement data. The sensor data packets will send the sensor data (gathered as a double precision floating point number) stored in 4 bytes of the UUID slots & the major and minor bytes of the packet. Additionally 2 bytes will be used (also from the UUID slots) to mark the exact type of data being sent (which sensor it is from). The same packet structure will be used by the base node to send data to the viewer.
 
+There will also be a continuous data collection mode, in which the mobile node will continuously gather and broadcast data packets without requiring the base node’s input, though the default behaviour will be discrete data collection.
+
 # Deliverables & Key Performance Indicators (KPI)
 
 1 Communication (base, mobile, viewer):
