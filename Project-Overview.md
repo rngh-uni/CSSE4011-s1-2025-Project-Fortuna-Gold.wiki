@@ -1,10 +1,10 @@
 # System Overview
+
 The project idea centers on developing a mobile environmental monitoring system, initially envisioned as an RC car but scalable to aerial drones. The Unmanned Ground Vehicle (UGV), will be equipped with a mobile node (Thingy52) that will collect critical environmental data via the onboard sensors (CO2, TVOC, humidity and temperature). The mobile node will transmit sensor data via bluetooth to a base node (nrf52840 dk) where it's processed and visualized via the viewer (M5 Core2). The base node will forward this data over to the server (PC) via serial communication. To ensure data integrity and trustworthiness, particularly for regulatory and scientific purposes, the server will record the sensor data on an IoT blockchain, which will be viewable via a web dashboard. In practical scaled applications long-range communication methods such as radio telemetry or cellular, would need to be implemented as an alternative to bluetooth communication and additional environmental sensors (PM2.5/ozone/NO2/SO2) could be connected to the mobile node to increase the exhaustiveness of the data collected.
 
 This approach enables efficient data collection in diverse and challenging environments, offering a cost-effective alternative to traditional monitoring stations. For instance, government agencies can use such a system for nationwide air quality monitoring, as demonstrated by programs like those of TERN, which employs drones for detailed ecosystem mapping and monitoring (https://www.tern.org.au/ecosystem-mapping-with-drone-remote-sensing/). The integration of blockchain technology enhances the reliability and transparency of the collected data, making it suitable for applications in regulatory compliance and scientific research. In a scaled application, this project would see an array of UGV’s or aerial drones being deployed each with their own base node, this approach would take advantage of the decentralised nature of blockchain data management systems to boost the integrity of the recorded data.
 
 Finally, the Mobile node will have 2 configurable modes of operation: Discrete and Continuous. In the discrete mode, the mobile node will wait to receive a signal from the base node before collecting and transmitting sensor data. In the Continuous mode, the mobile node will continuously collect and transmit the sensor data to the base node.
-
 
 # DIKW Pyramid
 
@@ -32,9 +32,17 @@ Both of the sensors can be accessed via the internal I2C bus (I2C_0). The follow
 <img width="200" alt="Screenshot 2025-05-16 122544" src="https://github.com/user-attachments/assets/8478cc98-5d1f-40b2-bd44-3da01ef83f06" />
 
 In addition to the raw sensor measurements, each sensor reading will be allocated an ID and a timestamp by the base node. 
+
 # Wireless Network Communications
 
+The system will use non-connectable undirected Bluetooth advertisements to communicate between the Thingy52 (mobile node) and nrf52840dk (base node), and the same for between the base node and the viewer. The packets will be structured with the iBeacon format.
+
+The base node will send a request for data collection, which the mobile node will receive. It will then collect data at its location, before sending the data for the base node to detect and read. The base node will also continuously broadcast the gathered sensor data for the M5 Core2 (viewer) to read and display the current sensor values.
+
+The base node’s commands to the mobile node will store its instructions in the major and minor bytes of the advertisement data. The sensor data packets will send the sensor data (gathered as a double precision floating point number) stored in 4 bytes of the UUID slots & the major and minor bytes of the packet. Additionally 2 bytes will be used (also from the UUID slots) to mark the exact type of data being sent (which sensor it is from). The same packet structure will be used by the base node to send data to the viewer.
+
 # Deliverables & Key Performance Indicators (KPI)
+
 1 Communication (base, mobile, viewer):
 The first KPI will be to establish communication between all the nodes and ensure signals and sensor values can be sent and transferred between all of them via bluetooth iBeacon protocols.
 
