@@ -61,6 +61,10 @@ The base node’s commands to the mobile node will store its instructions in the
 
 There will also be a continuous data collection mode, in which the mobile node will continuously gather and broadcast data packets without requiring the base node’s input, though the default behaviour will be discrete data collection.
 
+## Message Protocol Diagram
+
+![message_protocol_diagram](https://github.com/user-attachments/assets/fc6ad2ff-0548-450c-a3b6-c41476fa5d08)
+
 # Deliverables & Key Performance Indicators (KPI)
 
 1 Communication (base, mobile, viewer):
