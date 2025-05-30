@@ -68,7 +68,7 @@ There will also be a continuous data collection mode, in which the mobile node w
 # Deliverables & Key Performance Indicators (KPI)
 
 1 Communication (base, mobile, viewer):
-The first KPI will be to establish communication between all the nodes and ensure signals and sensor values can be sent and transferred between all of them via bluetooth iBeacon protocols.
+The first KPI will be to establish communication between all the nodes and ensure signals and sensor values can be sent and transferred between all of them via bluetooth iBeacon protocols. This will be achieved when data is being sent between the three nodes.
 
 2 Sensor Data:
 The next KPI will be to be able to initiate all 4 of the sensors on the device(Temp, Tvoc, CO2, humidity) used for the mobile node and then to have the mobile node be able to move around and record sensor data that will then be sent over bluetooth sequentially. 
