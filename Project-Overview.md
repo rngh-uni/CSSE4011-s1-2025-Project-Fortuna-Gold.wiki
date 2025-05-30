@@ -77,7 +77,7 @@ The next KPI will be to be able to initiate all 4 of the sensors on the device(T
 The next KPI is the usage of blockchain to store information. The way it will work is a signal is sent to the RC car from the PC the mobile node will respond by collecting and sending data back to the PC, the whole interaction will be stored into a block and each transactional block will be chained to the block before it. If all these things can be done successfully this will be a fulfillment of this KPI. 
 
 4 Web Dashboard:
-Another KPI will be use of a web dashboard to display the sensor values transmitted to the PC in 4 individual graphs for each of the sensors in order to be able to monitor the sensor values over time visually.
+Another KPI will be use of a web dashboard to display the sensor values transmitted to the PC in 4 individual graphs for each of the sensors in order to be able to monitor the sensor values over time visually. Furthermore the dashboard will have controls to control the mobile node mode of operation and the ability to select which sensors are being polled.
 
 5 Viewer
 This final KPI will be the usage of the screen on the M5 in order to display the data sent to it via bluetooth, this viewer will be used as a simple way of displaying the sensor values received after every transaction made between the mobile and base node. This will be done by using a bar chart that displays an assumed max value for each sensor based on the current environment for testing and then scaling all the values accordingly to be displayed onto one bar chart.
